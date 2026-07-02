@@ -2,6 +2,7 @@ import { useState } from "react";
 import { BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from "recharts";
 import * as ToggleGroup from "@radix-ui/react-toggle-group";
 import { TrendingUp, AlertCircle } from "lucide-react";
+import { usePet } from "../state";
 
 const dailyData = [
   { name: "Seg", food: 240, water: 320 },
@@ -21,6 +22,7 @@ const weeklyData = [
 ];
 
 export function History() {
+  const pet = usePet();
   const [view, setView] = useState<"daily" | "weekly">("daily");
 
   const data = view === "daily" ? dailyData : weeklyData;
@@ -93,8 +95,8 @@ export function History() {
             <div>
               <p className="text-green-900 mb-1">Dentro do esperado</p>
               <p className="text-sm text-green-700">
-                Os padrões de consumo do Neko estão saudáveis e consistentes
-                com as semanas anteriores.
+                Os padrões de consumo do {pet.name} estão saudáveis e
+                consistentes com as semanas anteriores.
               </p>
             </div>
           </div>

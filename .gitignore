@@ -1,0 +1,11 @@
+# dependências
+node_modules/
+
+# build (gerado pelo CI e publicado no GitHub Pages)
+dist/
+
+# logs e temporários
+*.log
+.DS_Store
+*.local
+cdp-profile*/
