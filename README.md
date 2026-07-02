@@ -1,9 +1,17 @@
-# Protótipo — Alimentador Automático para Pets
+# AutoPet — Sistema de alimentação automático para pets
 
 Protótipo de interface (Front-end) do sistema de informação modelado no
 **Trabalho 2 de Teoria Geral de Sistemas (IFES)**. Esta é a evolução do
 protótipo original criado no Figma Make, agora alinhado aos diagramas SysML
 (requisitos, casos de uso, BDD/IBD, máquinas de estado e sequência).
+
+🔗 **Demo online:** https://jvitorcalmon.github.io/autopet-app/
+(publicada no GitHub Pages a partir da branch `gh-pages`)
+
+📦 **Repositório:** https://github.com/jvitorcalmon/autopet-app
+
+> Para atualizar a demo após mudanças no código: rode `npm run build` e
+> republique o `dist/index.html` na branch `gh-pages`.
 
 O aplicativo simula a visão do tutor sobre o alimentador: acompanhar
 reservatórios, alimentar sob demanda, programar horários, ativar o Modo
